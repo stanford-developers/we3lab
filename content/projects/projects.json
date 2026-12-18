@@ -88,7 +88,8 @@
       "emusa",
       "haochiw",
       "dalyw",
-      "avd"
+      "avd",
+      "sampritc"
     ],
     "description": "Most pathways for decarbonizing the electricity sector by 2050 include substantial increases in intermittent renewable generation paired with several TWh of grid-scale energy storage. Grid scale storage includes the ability to shift or schedule large amounts of power over time and can be deployed via a diverse range of technologies, like batteries or pumped hydropower. This project aims to understand the degree to which we can use existing infrastructure as virtual storage, by scheduling the operations and consequently the power consumption of electrified industrial processes (e.g., water treatment plants, chemical manufacturing, data centers, etc.). Our group develops methods rooted in numerical optimization to design, operate, and evaluate energy flexibility strategies across a range of industrial sectors and geographic regions. By modeling these processes from the ground up, we aim to understand the cost and feasibility requirements to unlock more flexibility from existing infrastructure and strategies to design and deploy flexibility more effectively for next generation infrastructure.",
     "research_areas": [
